@@ -33,7 +33,7 @@ Run the below code, change the version number with the build image version
 
 `docker push 500447081210.dkr.ecr.eu-west-2.amazonaws.com/kbs-web:<version>`
 
-### Step 6: Push the kbs api docker image
+### Step 6: Push the kbs api docker image to ECR
 Run the below code, change the version number with the build image version
 
 `docker push 500447081210.dkr.ecr.eu-west-2.amazonaws.com/kbs-api:<version>`
