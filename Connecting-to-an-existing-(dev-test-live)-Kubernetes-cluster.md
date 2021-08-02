@@ -13,7 +13,7 @@ On the bastion host [install and configure AWS CLI](https://github.com/nationala
 ### Step 4: Allow the Kubectl to access the AWS EKS control plane
 To allow the Kubectl to access the AWS EKS control plane, user have to update the kubectl config. To update the config use the following command
 
-`aws eks --region eu-west-1 update-kubeconfig --name <eks-dev-cluster> --profile <devdsadmin>`
+`aws eks --region eu-west-2 update-kubeconfig --name <eks-cluster-name> --profile <devdsadmin>`
 
 here the region, name of the cluster and user profile have to be updated. 
 
