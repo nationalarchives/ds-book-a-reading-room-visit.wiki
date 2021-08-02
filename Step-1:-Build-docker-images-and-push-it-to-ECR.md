@@ -1,0 +1,39 @@
+## Overview
+This guide help the user to build the docker images (web & api) and push it to the AWS ECR.
+
+Build once and store the image in inter-site account ECR and deploy the same image to Dev/Test/Live environment as shown below.
+
+![Drawing1](https://user-images.githubusercontent.com/40386980/98025913-3d2c1880-1e02-11eb-8481-1516b05a1bcf.jpg)
+
+
+### Step 1: Get the latest code from Github (master branch)
+Open the power-shell as administrator and navigate to the kbs solution directory and get the latest code from the GitHub
+
+`git checkout master'
+
+'git pull'
+
+### Step 2: Build the kbs web docker image
+Run the below code, change the version number with subsequent number (refer the existing ECR to find the next number)
+
+`docker build -t 500447081210.dkr.ecr.eu-west-2.amazonaws.com/kbs-web:<version> -f Dockerfile-web .`
+
+### Step 3: Build the kbs api docker image
+Run the below code, change the version number with subsequent number (refer the existing ECR to find the next number)
+
+`docker build -t 500447081210.dkr.ecr.eu-west-2.amazonaws.com/kbs-api:<version> -f Dockerfile-api .`
+
+### Step 4: Authenticate to the ECR (inter-site account)
+Run the below code, replace <inter-site-profile-account> with the relevant profile
+
+`aws ecr get-login-password --region eu-west-2 --profile <inter-site-profile-account> | docker login --username AWS --password-stdin 500447081210.dkr.ecr.eu-west-2.amazonaws.com`
+
+### Step 5: Push the kbs web docker image to ECR
+Run the below code, change the version number with the build image version
+
+`docker push 500447081210.dkr.ecr.eu-west-2.amazonaws.com/kbs-web:<version>`
+
+### Step 6: Push the kbs api docker image
+Run the below code, change the version number with the build image version
+
+`docker push 500447081210.dkr.ecr.eu-west-2.amazonaws.com/kbs-api:<version>`
