@@ -9,7 +9,7 @@ Build once and store the image in inter-site account ECR and deploy the same ima
 ### Step 1: Get the latest code from Github (master branch)
 Open the power-shell as administrator and navigate to the kbs solution directory and get the latest code from the GitHub
 
-`git checkout master'
+`git checkout main'
 
 'git pull'
 
