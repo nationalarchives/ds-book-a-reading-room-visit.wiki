@@ -14,7 +14,7 @@ Open the power-shell as administrator and navigate to the kbs solution directory
 'git pull'
 
 ### Step 2: Build the kbs web docker image
-Run the below code, change the version number with subsequent number (refer the existing ECR to find the next number)
+Run the below code, change the version number with subsequent number (refer the existing ECR to find the next number). MMake sure you include the fullstop at the end of the command otherwise you will get a '"docker build" requires exactly 1 argument.'
 
 `docker build -t 500447081210.dkr.ecr.eu-west-2.amazonaws.com/kbs-web:<version> -f Dockerfile-web .`
 
