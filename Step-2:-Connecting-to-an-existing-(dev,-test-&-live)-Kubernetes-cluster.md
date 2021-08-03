@@ -15,7 +15,7 @@ To allow the Kubectl to access the AWS EKS control plane, user have to update th
 
 `aws eks --region eu-west-2 update-kubeconfig --name <eks-cluster-name> --profile <devdsadmin>`
 
-here the region, name of the cluster and user profile have to be updated. (Get the EKS cluster name from AWS console for the Dev, Test and Live accounts. See screenshotat bottom of the page for those used at present.)
+here the region, name of the cluster and user profile have to be updated. (Get the EKS cluster name from AWS console for the Dev, Test and Live accounts. See screenshot bottom of the page for those used at present.)
 
 if you've multiple contexts, to find the available contexts
 
