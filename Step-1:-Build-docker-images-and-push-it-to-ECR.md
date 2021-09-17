@@ -28,7 +28,7 @@ Run the below code, change the version number with subsequent number (refer the 
 If you get a message 'error during connect: In the default daemon configuration on Windows, the docker client must be run with elevated privileges to connect.' make sure you have Docker running on your machine.
 
 ### Step 4: Authenticate to the ECR (inter-site account)
-Run the below code, replace <inter-site-profile-account> with the relevant profile
+Run the below code, replacing <inter-site-profile-account> with your aws.credentials profile name for the DS-intersite account. (You do not have to change the username and password in the command.)
 
 `aws ecr get-login-password --region eu-west-2 --profile <inter-site-profile-account> | docker login --username AWS --password-stdin 500447081210.dkr.ecr.eu-west-2.amazonaws.com`
 
