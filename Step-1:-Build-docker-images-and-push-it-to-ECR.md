@@ -1,7 +1,7 @@
 ## Overview
 This guide help the user to build the docker images (web & api) and push it to the AWS ECR.
 
-Build once and store the image in inter-site account ECR and deploy the same image to Dev/Test/Live environment as shown below.
+Step 1, build once and store the image in ECR on the DS-intersite account and Step 2, deploy the same image to Dev/Test/Live environment.
 
 ![Drawing1](https://user-images.githubusercontent.com/40386980/98025913-3d2c1880-1e02-11eb-8481-1516b05a1bcf.jpg)
 
