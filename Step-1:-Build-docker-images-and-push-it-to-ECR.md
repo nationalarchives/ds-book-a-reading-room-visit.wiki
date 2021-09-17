@@ -7,7 +7,7 @@ Build once and store the image in inter-site account ECR and deploy the same ima
 
 
 ### Step 1: Get the latest code from Github (master branch)
-Open the power-shell as administrator and navigate to the kbs solution directory and get the latest code from the GitHub
+Open the power-shell as administrator and navigate to your kbs solution directory on your machine (e.g. cd C:\Repos\ds-book-a-reading-room-visit) and get the latest code from GitHub
 
 `git checkout main'
 
