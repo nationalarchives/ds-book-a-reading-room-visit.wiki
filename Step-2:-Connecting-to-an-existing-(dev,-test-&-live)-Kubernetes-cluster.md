@@ -30,8 +30,10 @@ To switch to a context run this command:
 
 e.g. kubectl config use-context arn:aws:eks:eu-west-2:825668827209:cluster/dev-eks-cluster
 
-Make sure you are on the right cluster:
+Double check you are on the right cluster as this will be the cluster you are deploying to:
 
 `kubectl config get-contexts`
+
+![image](https://user-images.githubusercontent.com/40386980/127825212-b5d42b3a-84fe-4694-a80e-f6c6caa22dab.png)
 
 [Major Step 3: Deploy KBS to Kubernetes cluster] is in the ds-terraform repo wiki (https://github.com/nationalarchives/ds-terraform/wiki/Step-3:-Deploy-KBS-to-Kubernetes-cluster)
