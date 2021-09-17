@@ -13,13 +13,13 @@ Open the power-shell as administrator and navigate to your kbs solution director
 
 'git pull'
 
-### Step 2: Build the kbs web docker image
-Run the below code, change the version number with subsequent number (refer the existing ECR to find the next number). Make sure you include the fullstop at the end of the command otherwise you will get a '"docker build" requires exactly 1 argument.'
+### Step 2: Build the kbs-web docker image
+Run the below code, change the version number with subsequent number (refer the ECR on DS-intersite ECR-->Repositories-->kbs-web to find the current image tag and increment by 1). Make sure you include the fullstop at the end of the command otherwise you will get a '"docker build" requires exactly 1 argument'.
 
 `docker build -t 500447081210.dkr.ecr.eu-west-2.amazonaws.com/kbs-web:<version> -f Dockerfile-web .`
 
-### Step 3: Build the kbs api docker image
-Run the below code, change the version number with subsequent number (refer the existing ECR to find the next number)
+### Step 3: Build the kbs-api docker image
+Run the below code, change the version number with subsequent number (refer the ECR on DS-intersite ECR-->Repositories-->kbs-api to find the current image tag and increment by 1). Make sure you include the fullstop at the end of the command otherwise you will get a '"docker build" requires exactly 1 argument'.
 
 `docker build -t 500447081210.dkr.ecr.eu-west-2.amazonaws.com/kbs-api:<version> -f Dockerfile-api .`
 
