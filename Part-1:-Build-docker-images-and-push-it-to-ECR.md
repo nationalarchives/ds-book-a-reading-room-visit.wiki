@@ -15,6 +15,8 @@ Part 1, build once and store the image in ECR on the DS-intersite account and Pa
 * vi.  Enter the build image version as the version Tag. (Get the version numbers from the AWS console or the [Terraform repo](https://github.com/nationalarchives/ds-terraform/tree/main/ds-eksctl))
 * vii. Run the workflow.
 
+## Goto Part 2 [Connecting to an existing Kubernetes cluster](https://github.com/nationalarchives/ds-book-a-reading-room-visit/wiki/Part-2:-Connecting-to-an-existing-(dev,-test-&-live)-Kubernetes-cluster)
+
 ### *** Steps 1 to 6 below are now superseded by using the 'KBS Build and Push API & Web' GitHub Action to perform them *** 
 
 #### Step 1: Get the latest code from Github (master branch)
