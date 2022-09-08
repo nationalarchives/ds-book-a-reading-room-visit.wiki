@@ -1,7 +1,7 @@
 ## Overview
 Building the docker images (web & api) and pushing them to the AWS ECR is now done through GitHub Actions
 
-Step 1, build once and store the image in ECR on the DS-intersite account and Step 2, deploy the same image to Dev/Test/Live environment.
+Part 1, build once and store the image in ECR on the DS-intersite account and Part 2, deploy the same image to Dev/Test/Live environment.
 
 ![Drawing1](https://user-images.githubusercontent.com/40386980/98025913-3d2c1880-1e02-11eb-8481-1516b05a1bcf.jpg)
 
