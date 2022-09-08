@@ -36,4 +36,4 @@ Double check you are on the right cluster as this will be the cluster you are de
 
 ![image](https://user-images.githubusercontent.com/40386980/127825212-b5d42b3a-84fe-4694-a80e-f6c6caa22dab.png)
 
-[Major Step 3: Deploy KBS to Kubernetes cluster] is in the ds-terraform repo wiki (https://github.com/nationalarchives/ds-terraform/wiki/Step-3:-Deploy-KBS-to-Kubernetes-cluster)
+Part 3: Deploy KBS to Kubernetes cluster is in the ds-terraform repo wiki (https://github.com/nationalarchives/ds-terraform/wiki/Step-3:-Deploy-KBS-to-Kubernetes-cluster)
