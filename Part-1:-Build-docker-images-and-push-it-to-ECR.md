@@ -10,9 +10,9 @@ Part 1, build once and store the image in ECR on the DS-intersite account and Pa
 * i.   Raise a PR and get your code change approved and merged into `main`.
 * ii.  Click on the 'Actions' menu item on https://github.com/nationalarchives/ds-book-a-reading-room-visit.
 * iii. Click on the 'KBS Build and Push API & Web' workflow button on the left hand menu.
-* iv.  Expand 'Run workflow'.
+* iv.  Expand 'Run workflow' dropdown on the right under workflow runs on the main page.
 * v.   Select the Web and/or the API checkbox depending on what you are deploying.
-* vi.  Enter the build image version as the version Tag. (Get the version numbers from the AWS console or the [Terraform repo](https://github.com/nationalarchives/ds-terraform/tree/main/ds-eksctl))
+* vi.  Enter the build image version as the version Tag. (Get the version numbers from the AWS console (DS-Intersite London ECR) or the web.yaml and api.yaml in the [Terraform repo](https://github.com/nationalarchives/ds-terraform/tree/main/ds-eksctl) environment cluster)
 * vii. Run the workflow.
 
 ## Goto Part 2 [Connecting to an existing Kubernetes cluster](https://github.com/nationalarchives/ds-book-a-reading-room-visit/wiki/Part-2:-Connecting-to-an-existing-(dev,-test-&-live)-Kubernetes-cluster)
