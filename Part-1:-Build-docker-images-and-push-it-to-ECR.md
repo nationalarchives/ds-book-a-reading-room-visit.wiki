@@ -15,7 +15,7 @@ Part 1, build once and store the image in ECR on the DS-intersite account and Pa
 * vi.  Enter the build image version as the version Tag. (Get the current version numbers from the AWS console (DS-Intersite London ECR) or the web.yaml and api.yaml in the [Terraform repo](https://github.com/nationalarchives/ds-terraform/tree/main/ds-eksctl) environment cluster and increment by 1.)
 * vii. Run the workflow.
 
-## Goto Part 2 [Connecting to an existing Kubernetes cluster](https://github.com/nationalarchives/ds-book-a-reading-room-visit/wiki/Part-2:-Connecting-to-an-existing-(dev,-test-&-live)-Kubernetes-cluster)
+## Goto Part 2 [Connecting to an existing Kubernetes cluster](https://github.com/nationalarchives/ds-book-a-reading-room-visit/wiki/Part-2:-Connecting-to-an-existing-(dev,-staging-&-live)-Kubernetes-cluster)
 
 
 ### *** Superseded ***
