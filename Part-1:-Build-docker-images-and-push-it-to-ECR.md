@@ -19,7 +19,7 @@ Part 1, build once and store the image in ECR on the DS-intersite account and Pa
 
 
 ### *** Superseded ***
-### Steps 1 to 6 below are now superseded by using the 'KBS Build and Push API & Web' GitHub Action to perform them
+### Steps 1 to 6 below are now superseded by using the 'KBS Build and Push API & Web' GitHub Action to perform them. So Goto the Part 2 document and follow the steps on there - [Connecting to an existing Kubernetes cluster](https://github.com/nationalarchives/ds-book-a-reading-room-visit/wiki/Part-2:-Connecting-to-an-existing-(dev,-test-&-live)-Kubernetes-cluster)
 
 #### Step 1: Get the latest code from Github (master branch)
 Open the power-shell as administrator and navigate to your kbs solution directory on your machine (e.g. cd C:\Repos\ds-book-a-reading-room-visit) and get the latest code from GitHub
